@@ -44,46 +44,55 @@ const AppShowcase = () => {
   }, []);
 
   return (
-    <div id="work" ref={sectionRef} className="app-showcase">
-      <div className="w-full">
-        <div className="showcaselayout">
-          <div ref={rydeRef} className="first-project-wrapper">
-            <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
-            </div>
-            <div className="text-content">
-              <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
-              </h2>
-              <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
-              </p>
-            </div>
-          </div>
+		<div id='work' ref={sectionRef} className='app-showcase'>
+			<div className='w-full'>
+				<div className='showcaselayout'>
+					<div ref={rydeRef} className='first-project-wrapper'>
+						<div className='image-wrapper'>
+							<img
+								src='/images/project1.png'
+								alt='Ryde App Interface'
+							/>
+						</div>
+						<div className='text-content'>
+							<h2>
+								Empowering Shopping & Learning with Engify — A
+								Feature-Rich Platform Built for the Next
+								Generation
+							</h2>
+							<p className='text-white-50 md:text-xl'>
+								A dynamic eCommerce and blogging platform
+								developed using HTML, CSS, JavaScript, and PHP —
+								designed to inspire, educate, and connect
+								aspiring engineers.
+							</p>
+						</div>
+					</div>
 
-          <div className="project-list-wrapper overflow-hidden">
-            <div className="project" ref={libraryRef}>
-              <div className="image-wrapper bg-[#FFEFDB]">
-                <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
-                />
-              </div>
-              <h2>The Library Management Platform</h2>
-            </div>
+					<div className='project-list-wrapper overflow-hidden'>
+						<div className='project' ref={libraryRef}>
+							<div className='image-wrapper bg-[#FFEFDB]'>
+								<img
+									src='/images/project2.png'
+									alt='Library Management Platform'
+								/>
+							</div>
+							<h2>MultiLex – Word Alternative Finder</h2>
+						</div>
 
-            <div className="project" ref={ycDirectoryRef}>
-              <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
-              </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+						<div className='project' ref={ycDirectoryRef}>
+							<div className='image-wrapper bg-[#FFE7EB]'>
+								<img
+									src='/images/project3.png'
+									alt='YC Directory App'
+								/>
+							</div>
+							<h2>Spotify Clone | Personal Project</h2>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
   );
 };
 
